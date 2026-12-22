@@ -129,7 +129,7 @@ axes:
     # ai acceleration_mm_per_sec2: 300–500
     # acceleration_mm_per_sec2: 25.000000
     acceleration_mm_per_sec2: 100.000000
-    max_travel_mm: 352.000000
+    max_travel_mm: 358.000000
     soft_limits: true
     motor0:
       limit_neg_pin: gpio.26:pu
