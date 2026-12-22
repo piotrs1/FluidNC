@@ -91,7 +91,7 @@ axes:
     steps_per_mm: 640.000000
     max_rate_mm_per_min: 4000.000000
     acceleration_mm_per_sec2: 100.000000
-    max_travel_mm: 515.000000
+    max_travel_mm: 521.000000
     soft_limits: true
     motor0:
       limit_neg_pin: gpio.32:pu
